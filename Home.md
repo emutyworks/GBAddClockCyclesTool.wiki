@@ -12,8 +12,10 @@ Editor to create Sprite/Tile data for Game Boy.
 ```
 ```
 
-## Demo
-https://emutyworks.github.io/GBAddClockCyclesTool/#
+## Goal
 
-<img src="">  
+## Demo
+https://emutyworks.github.io/GBAddClockCyclesTool/
+
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png">
 
