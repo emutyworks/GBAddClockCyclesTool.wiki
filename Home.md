@@ -1,4 +1,4 @@
-This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
+This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code. :D
 
 ## Related project
 * [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
