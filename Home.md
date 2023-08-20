@@ -10,6 +10,7 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Fixed to leave original comment.
 - Supported add clock cycles.
 ```
 
