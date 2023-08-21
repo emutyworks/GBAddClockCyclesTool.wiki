@@ -10,13 +10,14 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Supported clock cycles calculation.
 - Fixed to leave original comment.
 - Supported add clock cycles.
 ```
 
 ## ToDo
 ```
-- Support clock cycles calculation.
+- Supports addition of comment(include/macro etc.) clocks.
 ```
 
 ## Demo
