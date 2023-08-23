@@ -21,8 +21,8 @@ Editor to create Sprite/Tile data for Game Boy.
 https://emutyworks.github.io/GBAddClockCyclesTool/
 
 * Supported add the value in [xx] to the total.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png"><br>
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png">
 
 * Supported delete clock cycles comment.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool-2.png"><br>
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool-2.png">
 
