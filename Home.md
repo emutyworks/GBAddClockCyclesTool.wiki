@@ -24,5 +24,5 @@ https://emutyworks.github.io/GBAddClockCyclesTool/
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png"><br>
 
 * Supported delete clock cycles comment.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool-2.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool-2.png"><br>
 
