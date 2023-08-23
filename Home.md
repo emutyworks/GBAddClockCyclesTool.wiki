@@ -10,19 +10,19 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Supported delete clock cycles comment.
 - Supported add the value in [xx] to the total.
 - Supported clock cycles calculation.
 - Fixed to leave original comment.
 - Supported add clock cycles.
 ```
 
-## ToDo
-```
-- Support delete clock cycles comment.
-```
-
 ## Demo
 https://emutyworks.github.io/GBAddClockCyclesTool/
 
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png">
+* Supported add the value in [xx] to the total.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool.png"><br>
+
+* Supported delete clock cycles comment.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBAddClockCyclesTool/wiki/GBAddClockCyclesTool-2.png">
 
